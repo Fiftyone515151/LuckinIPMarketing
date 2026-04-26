@@ -1,8 +1,29 @@
 # LuckinIPMarketing
 
+> A data-driven marketing analysis project on the Luckin Coffee × Duolingo collaboration.
+
 以“瑞幸 × 多邻国”联名为案例，分析 IP 联名营销如何沿着“社交话题 -> 产品转化 -> 品牌心智”链路影响品牌价值。
 
-本仓库包含该项目的数据采集、清洗、Gephi 网络分析、机器学习建模、Tableau 分析宽表，以及最终图表与中间产物。
+![Data](https://img.shields.io/badge/data-710%20valid%20samples-blue)
+![Platforms](https://img.shields.io/badge/platforms-Xiaohongshu%20%7C%20Weibo-green)
+![Analysis](https://img.shields.io/badge/analysis-Gephi%20%7C%20ML%20%7C%20Tableau-orange)
+
+本仓库包含：
+- 社媒数据采集与清洗脚本
+- Gephi 关键词共现网络分析
+- 文本聚类、多标签分类与情感分类
+- Tableau 分析宽表与可视化产物
+- 可直接复用的中间数据与报告文件
+
+## Quick Start
+
+- 研究正文：[大数据营销-期中作业-吴易.md](/Users/mac/Desktop/luckin/大数据营销-期中作业-吴易.md)
+- 技术路线：[tech_route_summary.md](/Users/mac/Desktop/luckin/tech_route_summary.md)
+- 主分析表：[master_cleaned.csv](/Users/mac/Desktop/luckin/data/processed/master_cleaned.csv)
+- Gephi 网络文件：[network.gexf](/Users/mac/Desktop/luckin/data/processed/gephi/network.gexf)
+- 机器学习洞察：[ml_insights_report.md](/Users/mac/Desktop/luckin/data/processed/ml/ml_insights_report.md)
+- ML 图表总览：[index.html](/Users/mac/Desktop/luckin/data/processed/ml_charts/index.html)
+- Tableau 宽表：[tableau_wide_table.csv](/Users/mac/Desktop/luckin/data/processed/tableau/tableau_wide_table.csv)
 
 ## 研究问题
 
@@ -80,21 +101,16 @@
 - [data/processed/tableau/tableau_wide_table.csv](/Users/mac/Desktop/luckin/data/processed/tableau/tableau_wide_table.csv)
 - [data/processed/tableau/tableau_wide_table_dictionary.csv](/Users/mac/Desktop/luckin/data/processed/tableau/tableau_wide_table_dictionary.csv)
 
-## 主要发现
+## Key Findings
 
 基于 Gephi、机器学习和 Tableau 的综合分析，项目得到以下核心结论：
 
-1. 叙事驱动仍是这次联名的主导机制。全量 `710` 条样本中，剧情/婚礼叙事类内容为 `395` 条，占 `55.6%`；产品相关内容为 `342` 条，占 `48.2%`。这说明用户首先被婚礼、结婚、短剧等故事结构吸引。
-
-2. 产品讨论已经形成第二层关注，并且情绪更偏正向。产品类内容中，正向情绪占 `21.6%`，负向情绪占 `11.4%`。联名没有停留在“只会玩梗”的层面，而是确实进入了饮品与口味判断。
-
-3. 品牌心智有沉淀，但规模仍小于事件叙事。品牌心智类内容为 `143` 条，占 `20.1%`，其中正向占比 `28.0%`。说明“会玩、创意强、年轻”等认知在形成，但更像事件后的品牌加分，而不是主讨论中心。
-
-4. 平台分工已经出现差异。微博更偏事件传播，小红书更偏产品评价和品牌认知沉淀。微博中的剧情叙事类占比 `60.0%`，而小红书中的产品类占比 `51.6%`，品牌心智类占比 `25.9%`。
-
-5. 负面反馈存在，但没有压过正面消费信号。负面反馈类内容占 `11.4%`，平均互动分位值低于产品类内容。联名整体仍以高关注和相对正向接受为主。
-
-6. 事件爆发期由剧情叙事驱动，长尾期开始出现情绪分化。`burst` 阶段剧情类占比 `69.5%`，而 `tail` 阶段负向情绪升至 `13.0%`，说明后期讨论逐渐回到产品体验和审美疲劳。
+- Narrative was the primary driver: `395 / 710` samples (`55.6%`) were identified as story/wedding-driven content.
+- Product discussion became the second layer of attention: `342 / 710` samples (`48.2%`) focused on products or taste.
+- Brand mindset did grow, but at a smaller scale: `143 / 710` samples (`20.1%`) reflected brand associations such as “会玩” and “创意强”.
+- Platform roles diverged: Weibo was more event-driven, while Xiaohongshu carried more product evaluation and brand perception.
+- Negative feedback existed, but did not dominate the discussion.
+- The burst phase was driven by narrative amplification; the tail phase saw more negative sentiment and product-level scrutiny.
 
 详细文本见：
 - [data/processed/ml/ml_insights_report.md](/Users/mac/Desktop/luckin/data/processed/ml/ml_insights_report.md)
@@ -116,7 +132,7 @@ luckin/
 └── 大数据营销-期中作业-吴易.md   # 作业正文
 ```
 
-## 关键文件
+## Key Outputs
 
 - [data/processed/master_cleaned.csv](/Users/mac/Desktop/luckin/data/processed/master_cleaned.csv)
 - [data/processed/gephi/network.gexf](/Users/mac/Desktop/luckin/data/processed/gephi/network.gexf)
@@ -125,7 +141,7 @@ luckin/
 - [data/processed/ml_charts/index.html](/Users/mac/Desktop/luckin/data/processed/ml_charts/index.html)
 - [data/processed/tableau/tableau_wide_table.csv](/Users/mac/Desktop/luckin/data/processed/tableau/tableau_wide_table.csv)
 
-## 使用方式
+## Repo Guide
 
 如果你想继续复现或扩展这个项目，建议按以下顺序阅读：
 
@@ -135,7 +151,7 @@ luckin/
 4. 用 [data/processed/ml](/Users/mac/Desktop/luckin/data/processed/ml) 查看机器学习结果
 5. 用 [data/processed/tableau/tableau_wide_table.csv](/Users/mac/Desktop/luckin/data/processed/tableau/tableau_wide_table.csv) 进入 Tableau 分析
 
-## 说明
+## Notes
 
 - 本仓库中的社媒数据仅用于课程研究与学习分析
 - 平台采集依赖登录态、网页端接口和浏览器自动化，不代表稳定的官方接口能力
