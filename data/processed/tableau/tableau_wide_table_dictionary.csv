@@ -1,0 +1,23 @@
+﻿field,meaning
+post_id,唯一内容ID
+platform,平台
+date_norm,标准日期 YYYY-MM-DD
+year,年份
+year_month,年月
+year_week,ISO周
+stage_auto,自动阶段
+stage_cn,自动阶段中文
+engagement_raw,互动总量 likes+comments+favorites
+engagement_pct,平台内互动分位
+engagement_bucket,互动分档
+pred_sentiment,预测情感
+sentiment_score,情感数值 negative=-1 neutral=0 positive=1
+primary_topic,主要主题
+topic_combo,命中的全部主题
+pred_story,是否命中剧情叙事
+pred_product,是否命中产品口味
+pred_merchandise,是否命中周边物料
+pred_social_display,是否命中社交展示
+pred_brand_association,是否命中品牌心智
+pred_store_experience,是否命中消费体验
+pred_negative_feedback,是否命中负面反馈

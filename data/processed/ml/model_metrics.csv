@@ -1,0 +1,12 @@
+﻿task,label,precision,recall,f1,support
+multilabel,story,0.9375,0.9375,0.9375,74
+multilabel,product,0.7778,0.6364,0.7,56
+multilabel,merchandise,1.0,0.5556,0.7143,37
+multilabel,social_display,0.0,0.0,0.0,15
+multilabel,brand_association,0.6667,1.0,0.8,20
+multilabel,store_experience,0.5,0.3333,0.4,11
+multilabel,negative_feedback,0.5,0.5,0.5,13
+sentiment,overall,0.8333,0.8333,0.7475,120
+sentiment_class,negative,1.0,0.5,0.6667,12
+sentiment_class,neutral,0.8824,0.9375,0.9091,83
+sentiment_class,positive,0.6667,0.6667,0.6667,25

@@ -1,0 +1,15 @@
+﻿platform,label,count,share_in_platform,mean_engagement_pct
+weibo,story,111,0.6,0.5502
+weibo,product,71,0.3838,0.6027
+weibo,merchandise,55,0.2973,0.4829
+weibo,social_display,9,0.0486,0.6276
+weibo,brand_association,7,0.0378,0.4378
+weibo,store_experience,11,0.0595,0.5725
+weibo,negative_feedback,12,0.0649,0.4644
+xiaohongshu,story,284,0.541,0.5109
+xiaohongshu,product,271,0.5162,0.5247
+xiaohongshu,merchandise,122,0.2324,0.4634
+xiaohongshu,social_display,47,0.0895,0.5957
+xiaohongshu,brand_association,136,0.259,0.4722
+xiaohongshu,store_experience,29,0.0552,0.5708
+xiaohongshu,negative_feedback,69,0.1314,0.4715

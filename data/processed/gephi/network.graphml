@@ -1,0 +1,2309 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="platform_hint" attr.type="string"/>
+<key id="d5" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d3" for="node" attr.name="platform_hint" attr.type="string"/>
+<key id="d2" for="node" attr.name="frequency" attr.type="long"/>
+<key id="d1" for="node" attr.name="category" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="rui">
+  <data key="d0">瑞幸</data>
+  <data key="d1">brand</data>
+  <data key="d2">699</data>
+  <data key="d3">all</data>
+</node>
+<node id="duo">
+  <data key="d0">多邻国</data>
+  <data key="d1">ip</data>
+  <data key="d2">506</data>
+  <data key="d3">all</data>
+</node>
+<node id="wedding">
+  <data key="d0">婚礼</data>
+  <data key="d1">story</data>
+  <data key="d2">150</data>
+  <data key="d3">all</data>
+</node>
+<node id="marriage">
+  <data key="d0">结婚</data>
+  <data key="d1">story</data>
+  <data key="d2">265</data>
+  <data key="d3">all</data>
+</node>
+<node id="plot">
+  <data key="d0">剧情</data>
+  <data key="d1">story</data>
+  <data key="d2">61</data>
+  <data key="d3">all</data>
+</node>
+<node id="crazy">
+  <data key="d0">发疯</data>
+  <data key="d1">story</data>
+  <data key="d2">96</data>
+  <data key="d3">all</data>
+</node>
+<node id="alliance">
+  <data key="d0">联姻</data>
+  <data key="d1">story</data>
+  <data key="d2">97</data>
+  <data key="d3">all</data>
+</node>
+<node id="divorce">
+  <data key="d0">离婚</data>
+  <data key="d1">story</data>
+  <data key="d2">42</data>
+  <data key="d3">all</data>
+</node>
+<node id="drink">
+  <data key="d0">饮品</data>
+  <data key="d1">product</data>
+  <data key="d2">359</data>
+  <data key="d3">all</data>
+</node>
+<node id="green_latte">
+  <data key="d0">绿沙沙拿铁</data>
+  <data key="d1">product</data>
+  <data key="d2">140</data>
+  <data key="d3">all</data>
+</node>
+<node id="grape_americano">
+  <data key="d0">葡萄冰萃美式</data>
+  <data key="d1">product</data>
+  <data key="d2">66</data>
+  <data key="d3">all</data>
+</node>
+<node id="latte">
+  <data key="d0">拿铁</data>
+  <data key="d1">product</data>
+  <data key="d2">171</data>
+  <data key="d3">all</data>
+</node>
+<node id="americano">
+  <data key="d0">冰萃美式</data>
+  <data key="d1">product</data>
+  <data key="d2">75</data>
+  <data key="d3">all</data>
+</node>
+<node id="good_taste">
+  <data key="d0">好喝</data>
+  <data key="d1">taste</data>
+  <data key="d2">91</data>
+  <data key="d3">all</data>
+</node>
+<node id="bad_taste">
+  <data key="d0">难喝</data>
+  <data key="d1">negative_feedback</data>
+  <data key="d2">27</data>
+  <data key="d3">all</data>
+</node>
+<node id="taste">
+  <data key="d0">口味</data>
+  <data key="d1">taste</data>
+  <data key="d2">53</data>
+  <data key="d3">all</data>
+</node>
+<node id="merch">
+  <data key="d0">周边</data>
+  <data key="d1">merchandise</data>
+  <data key="d2">116</data>
+  <data key="d3">all</data>
+</node>
+<node id="cup">
+  <data key="d0">杯子</data>
+  <data key="d1">merchandise</data>
+  <data key="d2">91</data>
+  <data key="d3">all</data>
+</node>
+<node id="sticker">
+  <data key="d0">贴纸</data>
+  <data key="d1">merchandise</data>
+  <data key="d2">62</data>
+  <data key="d3">all</data>
+</node>
+<node id="packaging">
+  <data key="d0">包装</data>
+  <data key="d1">merchandise</data>
+  <data key="d2">78</data>
+  <data key="d3">all</data>
+</node>
+<node id="checkin">
+  <data key="d0">打卡</data>
+  <data key="d1">social</data>
+  <data key="d2">46</data>
+  <data key="d3">all</data>
+</node>
+<node id="photogenic">
+  <data key="d0">出片</data>
+  <data key="d1">social</data>
+  <data key="d2">11</data>
+  <data key="d3">all</data>
+</node>
+<node id="collect">
+  <data key="d0">收藏</data>
+  <data key="d1">behavior</data>
+  <data key="d2">13</data>
+  <data key="d3">all</data>
+</node>
+<node id="fun">
+  <data key="d0">会玩</data>
+  <data key="d1">brand_association</data>
+  <data key="d2">63</data>
+  <data key="d3">all</data>
+</node>
+<node id="young">
+  <data key="d0">年轻</data>
+  <data key="d1">brand_association</data>
+  <data key="d2">52</data>
+  <data key="d3">all</data>
+</node>
+<node id="creative">
+  <data key="d0">创意强</data>
+  <data key="d1">brand_association</data>
+  <data key="d2">68</data>
+  <data key="d3">all</data>
+</node>
+<node id="brainwash">
+  <data key="d0">洗脑</data>
+  <data key="d1">brand_association</data>
+  <data key="d2">18</data>
+  <data key="d3">all</data>
+</node>
+<node id="overmarketing">
+  <data key="d0">营销过度</data>
+  <data key="d1">negative_feedback</data>
+  <data key="d2">5</data>
+  <data key="d3">xiaohongshu</data>
+</node>
+<node id="repurchase">
+  <data key="d0">复购</data>
+  <data key="d1">behavior</data>
+  <data key="d2">2</data>
+  <data key="d3">xiaohongshu</data>
+</node>
+<node id="worth_buying">
+  <data key="d0">值得买</data>
+  <data key="d1">behavior</data>
+  <data key="d2">38</data>
+  <data key="d3">all</data>
+</node>
+<node id="sold_out">
+  <data key="d0">缺货</data>
+  <data key="d1">store_experience</data>
+  <data key="d2">12</data>
+  <data key="d3">all</data>
+</node>
+<node id="queue">
+  <data key="d0">排队</data>
+  <data key="d1">store_experience</data>
+  <data key="d2">4</data>
+  <data key="d3">xiaohongshu</data>
+</node>
+<node id="store_exp">
+  <data key="d0">门店体验</data>
+  <data key="d1">store_experience</data>
+  <data key="d2">48</data>
+  <data key="d3">all</data>
+</node>
+<node id="coupon">
+  <data key="d0">优惠券</data>
+  <data key="d1">behavior</data>
+  <data key="d2">14</data>
+  <data key="d3">all</data>
+</node>
+<node id="price">
+  <data key="d0">价格</data>
+  <data key="d1">behavior</data>
+  <data key="d2">46</data>
+  <data key="d3">all</data>
+</node>
+<edge source="rui" target="duo">
+  <data key="d4">495</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="drink">
+  <data key="d4">356</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="marriage">
+  <data key="d4">261</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="latte">
+  <data key="d4">171</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="wedding">
+  <data key="d4">148</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="green_latte">
+  <data key="d4">140</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="merch">
+  <data key="d4">115</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="alliance">
+  <data key="d4">97</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="crazy">
+  <data key="d4">96</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="good_taste">
+  <data key="d4">91</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="cup">
+  <data key="d4">87</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="americano">
+  <data key="d4">75</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="packaging">
+  <data key="d4">75</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="creative">
+  <data key="d4">66</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="grape_americano">
+  <data key="d4">65</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="fun">
+  <data key="d4">63</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="plot">
+  <data key="d4">61</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="sticker">
+  <data key="d4">60</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="taste">
+  <data key="d4">53</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="young">
+  <data key="d4">50</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="store_exp">
+  <data key="d4">47</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="checkin">
+  <data key="d4">45</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="price">
+  <data key="d4">44</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="divorce">
+  <data key="d4">42</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="worth_buying">
+  <data key="d4">38</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="bad_taste">
+  <data key="d4">27</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="brainwash">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="coupon">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="collect">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="sold_out">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="photogenic">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="rui" target="overmarketing">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="rui" target="queue">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="rui" target="repurchase">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="duo" target="marriage">
+  <data key="d4">232</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="drink">
+  <data key="d4">224</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="wedding">
+  <data key="d4">123</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="latte">
+  <data key="d4">102</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="merch">
+  <data key="d4">102</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="crazy">
+  <data key="d4">90</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="green_latte">
+  <data key="d4">88</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="alliance">
+  <data key="d4">80</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="cup">
+  <data key="d4">78</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="packaging">
+  <data key="d4">70</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="creative">
+  <data key="d4">62</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="fun">
+  <data key="d4">61</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="plot">
+  <data key="d4">60</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="sticker">
+  <data key="d4">52</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="young">
+  <data key="d4">50</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="checkin">
+  <data key="d4">45</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="good_taste">
+  <data key="d4">42</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="divorce">
+  <data key="d4">37</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="price">
+  <data key="d4">28</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="store_exp">
+  <data key="d4">25</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="worth_buying">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="taste">
+  <data key="d4">21</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="americano">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="grape_americano">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="brainwash">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="sold_out">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="collect">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="coupon">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="photogenic">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="bad_taste">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="duo" target="overmarketing">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="duo" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="marriage">
+  <data key="d4">84</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="drink">
+  <data key="d4">82</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="crazy">
+  <data key="d4">45</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="creative">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="alliance">
+  <data key="d4">36</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="plot">
+  <data key="d4">36</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="latte">
+  <data key="d4">35</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="fun">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="green_latte">
+  <data key="d4">30</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="merch">
+  <data key="d4">24</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="young">
+  <data key="d4">23</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="packaging">
+  <data key="d4">20</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="good_taste">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="cup">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="worth_buying">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="divorce">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="checkin">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="americano">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="grape_americano">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="price">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="store_exp">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="brainwash">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="taste">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="coupon">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="wedding" target="sticker">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="collect">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="overmarketing">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="wedding" target="photogenic">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="drink">
+  <data key="d4">118</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="crazy">
+  <data key="d4">46</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="latte">
+  <data key="d4">41</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="alliance">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="plot">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="merch">
+  <data key="d4">38</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="green_latte">
+  <data key="d4">37</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="packaging">
+  <data key="d4">33</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="creative">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="cup">
+  <data key="d4">29</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="fun">
+  <data key="d4">29</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="young">
+  <data key="d4">25</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="checkin">
+  <data key="d4">16</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="good_taste">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="worth_buying">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="price">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="divorce">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="sticker">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="americano">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="collect">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="coupon">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="grape_americano">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="brainwash">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="store_exp">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="marriage" target="overmarketing">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="sold_out">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="marriage" target="taste">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="alliance">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="creative">
+  <data key="d4">29</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="fun">
+  <data key="d4">26</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="crazy">
+  <data key="d4">25</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="drink">
+  <data key="d4">24</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="young">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="latte">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="packaging">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="green_latte">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="merch">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="worth_buying">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="brainwash">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="price">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="divorce">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="overmarketing">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="collect">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="good_taste">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="plot" target="store_exp">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="plot" target="taste">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="fun">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="drink">
+  <data key="d4">36</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="creative">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="alliance">
+  <data key="d4">30</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="young">
+  <data key="d4">30</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="merch">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="worth_buying">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="latte">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="divorce">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="green_latte">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="good_taste">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="price">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="brainwash">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="checkin">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="packaging">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="americano">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="cup">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="store_exp">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="crazy" target="grape_americano">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="collect">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="taste">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="overmarketing">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="crazy" target="photogenic">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="drink">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="creative">
+  <data key="d4">30</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="fun">
+  <data key="d4">26</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="latte">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="worth_buying">
+  <data key="d4">17</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="young">
+  <data key="d4">17</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="green_latte">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="good_taste">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="merch">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="packaging">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="store_exp">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="price">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="brainwash">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="taste">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="divorce">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="overmarketing">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="checkin">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="collect">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="alliance" target="cup">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="photogenic">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="alliance" target="sticker">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="fun">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="drink">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="latte">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="green_latte">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="young">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="creative">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="bad_taste">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">weibo</data>
+</edge>
+<edge source="divorce" target="good_taste">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="americano">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="checkin">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="cup">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="divorce" target="grape_americano">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="divorce" target="taste">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="drink" target="latte">
+  <data key="d4">136</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="green_latte">
+  <data key="d4">111</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="merch">
+  <data key="d4">82</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="good_taste">
+  <data key="d4">68</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="cup">
+  <data key="d4">58</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="americano">
+  <data key="d4">56</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="packaging">
+  <data key="d4">51</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="grape_americano">
+  <data key="d4">47</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="drink" target="taste">
+  <data key="d4">46</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="store_exp">
+  <data key="d4">39</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="sticker">
+  <data key="d4">38</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="checkin">
+  <data key="d4">36</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="creative">
+  <data key="d4">33</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="price">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="worth_buying">
+  <data key="d4">27</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="drink" target="young">
+  <data key="d4">26</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="fun">
+  <data key="d4">23</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="bad_taste">
+  <data key="d4">16</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="coupon">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="sold_out">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="photogenic">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="drink" target="brainwash">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="drink" target="collect">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="latte">
+  <data key="d4">140</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="good_taste">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="merch">
+  <data key="d4">27</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="taste">
+  <data key="d4">27</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="cup">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="americano">
+  <data key="d4">18</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="grape_americano">
+  <data key="d4">17</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="packaging">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="checkin">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="sticker">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="bad_taste">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="price">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="creative">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="store_exp">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="worth_buying">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="green_latte" target="fun">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="photogenic">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="young">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="green_latte" target="brainwash">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="americano">
+  <data key="d4">64</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="grape_americano" target="good_taste">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="grape_americano" target="taste">
+  <data key="d4">20</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="latte">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="bad_taste">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="grape_americano" target="cup">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="grape_americano" target="merch">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="packaging">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="store_exp">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="sticker">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="worth_buying">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="grape_americano" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="latte" target="good_taste">
+  <data key="d4">52</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="taste">
+  <data key="d4">35</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="merch">
+  <data key="d4">33</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="cup">
+  <data key="d4">28</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="americano">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="packaging">
+  <data key="d4">20</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="checkin">
+  <data key="d4">16</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="sticker">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="creative">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="latte" target="price">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="latte" target="store_exp">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="worth_buying">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="latte" target="bad_taste">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="young">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="fun">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="coupon">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="latte" target="photogenic">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="latte" target="brainwash">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="good_taste">
+  <data key="d4">34</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="americano" target="taste">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="bad_taste">
+  <data key="d4">13</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="americano" target="cup">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="merch">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="price">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="americano" target="store_exp">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="sticker">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="americano" target="packaging">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="worth_buying">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="americano" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="taste">
+  <data key="d4">23</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="merch">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="cup">
+  <data key="d4">16</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="store_exp">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="packaging">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="sticker">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="bad_taste">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="checkin">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="good_taste" target="worth_buying">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="creative">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="young">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="brainwash">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="good_taste" target="fun">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="cup">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="merch">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="store_exp">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="taste">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="brainwash">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="bad_taste" target="sticker">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="cup">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="merch">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="price">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="creative">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="store_exp">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="worth_buying">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="young">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="brainwash">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="checkin">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="packaging">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="fun">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="taste" target="sticker">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="cup">
+  <data key="d4">40</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="packaging">
+  <data key="d4">37</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="sticker">
+  <data key="d4">30</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="creative">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="store_exp">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="checkin">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="sold_out">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="young">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="coupon">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="fun">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="worth_buying">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="brainwash">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="merch" target="collect">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="price">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="merch" target="photogenic">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="cup" target="packaging">
+  <data key="d4">33</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="sticker">
+  <data key="d4">27</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="store_exp">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="checkin">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="coupon">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="cup" target="price">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="cup" target="sold_out">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="creative">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="cup" target="collect">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="cup" target="worth_buying">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="cup" target="young">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="sticker" target="packaging">
+  <data key="d4">24</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="sticker" target="checkin">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="sticker" target="store_exp">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="sticker" target="coupon">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="sticker" target="sold_out">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="sticker" target="price">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="sticker" target="collect">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="packaging" target="creative">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="store_exp">
+  <data key="d4">15</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="packaging" target="checkin">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="packaging" target="photogenic">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="fun">
+  <data key="d4">8</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="brainwash">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="worth_buying">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="young">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="coupon">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="overmarketing">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="sold_out">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="packaging" target="collect">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="packaging" target="price">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="fun">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="store_exp">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="checkin" target="creative">
+  <data key="d4">10</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="price">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="young">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="coupon">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="brainwash">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="checkin" target="worth_buying">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="photogenic" target="creative">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="photogenic" target="worth_buying">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="photogenic" target="brainwash">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="photogenic" target="store_exp">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="photogenic" target="young">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="collect" target="creative">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="collect" target="worth_buying">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="collect" target="fun">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="collect" target="brainwash">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="collect" target="young">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="fun" target="creative">
+  <data key="d4">31</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="fun" target="young">
+  <data key="d4">22</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="fun" target="worth_buying">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="fun" target="brainwash">
+  <data key="d4">7</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="fun" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="fun" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="fun" target="store_exp">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="young" target="creative">
+  <data key="d4">32</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="young" target="brainwash">
+  <data key="d4">11</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="young" target="worth_buying">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="young" target="store_exp">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="young" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="young" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="young" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="creative" target="worth_buying">
+  <data key="d4">19</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="creative" target="brainwash">
+  <data key="d4">14</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="creative" target="store_exp">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="creative" target="price">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="creative" target="overmarketing">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="creative" target="queue">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="creative" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="brainwash" target="worth_buying">
+  <data key="d4">4</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="brainwash" target="price">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="brainwash" target="store_exp">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="overmarketing" target="worth_buying">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="worth_buying" target="store_exp">
+  <data key="d4">12</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="worth_buying" target="price">
+  <data key="d4">6</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="worth_buying" target="coupon">
+  <data key="d4">2</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="sold_out" target="coupon">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="sold_out" target="store_exp">
+  <data key="d4">3</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="store_exp" target="price">
+  <data key="d4">9</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+<edge source="store_exp" target="coupon">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">xiaohongshu</data>
+</edge>
+<edge source="coupon" target="price">
+  <data key="d4">5</data>
+  <data key="d5">cooccurrence</data>
+  <data key="d6">all</data>
+</edge>
+</graph></graphml>

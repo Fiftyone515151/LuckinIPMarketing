@@ -1,0 +1,5 @@
+﻿stage,count,story_share,product_share,brand_association_share,negative_share
+preheat,20,0.4,0.45,0.0,0.0
+announce,132,0.4545,0.5606,0.0985,0.0758
+burst,167,0.6946,0.4731,0.2635,0.0419
+tail,115,0.5304,0.3304,0.2609,0.1304

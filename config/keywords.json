@@ -1,0 +1,56 @@
+{
+  "study_topic": "瑞幸 × 多邻国联名研究",
+  "platforms": [
+    "xiaohongshu",
+    "weibo",
+    "dianping"
+  ],
+  "time_stages": [
+    "预热",
+    "官宣",
+    "爆发",
+    "长尾"
+  ],
+  "keywords": {
+    "core": [
+      "瑞幸 多邻国",
+      "瑞幸 多儿",
+      "瑞幸 联名 多邻国"
+    ],
+    "event": [
+      "瑞幸 婚礼",
+      "瑞幸 结婚",
+      "瑞幸 联姻",
+      "瑞幸 多邻国 婚礼"
+    ],
+    "product_merch": [
+      "绿沙沙拿铁",
+      "葡萄冰萃美式",
+      "瑞幸 多邻国 杯子",
+      "瑞幸 多邻国 周边",
+      "瑞幸 多邻国 贴纸"
+    ],
+    "extended": [
+      "瑞幸多邻国",
+      "瑞幸多邻国联名",
+      "瑞幸多邻国结婚",
+      "多儿 瑞幸",
+      "偶们结婚鸟",
+      "商业联姻",
+      "学习靠紫绿",
+      "瑞幸 多邻国 离婚"
+    ],
+    "control_group": [
+      "瑞幸 猫和老鼠",
+      "瑞幸 猫和老鼠 联名",
+      "瑞幸 猫和老鼠 杯子",
+      "瑞幸 猫和老鼠 周边"
+    ]
+  },
+  "sampling_targets": {
+    "xiaohongshu_candidate": 500,
+    "weibo_candidate": 300,
+    "dianping_candidate_stores": 10,
+    "minimum_valid_total": 500
+  }
+}

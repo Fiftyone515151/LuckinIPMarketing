@@ -1,0 +1,2774 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-04-20">
+    <creator>NetworkX 3.3</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="edge_type" type="string" />
+      <attribute id="4" title="platform_hint" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="category" type="string" />
+      <attribute id="1" title="frequency" type="long" />
+      <attribute id="2" title="platform_hint" type="string" />
+    </attributes>
+    <nodes>
+      <node id="rui" label="瑞幸">
+        <attvalues>
+          <attvalue for="0" value="brand" />
+          <attvalue for="1" value="699" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="duo" label="多邻国">
+        <attvalues>
+          <attvalue for="0" value="ip" />
+          <attvalue for="1" value="506" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="wedding" label="婚礼">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="150" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="marriage" label="结婚">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="265" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="plot" label="剧情">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="61" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="crazy" label="发疯">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="96" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="alliance" label="联姻">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="97" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="divorce" label="离婚">
+        <attvalues>
+          <attvalue for="0" value="story" />
+          <attvalue for="1" value="42" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="drink" label="饮品">
+        <attvalues>
+          <attvalue for="0" value="product" />
+          <attvalue for="1" value="359" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="green_latte" label="绿沙沙拿铁">
+        <attvalues>
+          <attvalue for="0" value="product" />
+          <attvalue for="1" value="140" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="grape_americano" label="葡萄冰萃美式">
+        <attvalues>
+          <attvalue for="0" value="product" />
+          <attvalue for="1" value="66" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="latte" label="拿铁">
+        <attvalues>
+          <attvalue for="0" value="product" />
+          <attvalue for="1" value="171" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="americano" label="冰萃美式">
+        <attvalues>
+          <attvalue for="0" value="product" />
+          <attvalue for="1" value="75" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="good_taste" label="好喝">
+        <attvalues>
+          <attvalue for="0" value="taste" />
+          <attvalue for="1" value="91" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="bad_taste" label="难喝">
+        <attvalues>
+          <attvalue for="0" value="negative_feedback" />
+          <attvalue for="1" value="27" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="taste" label="口味">
+        <attvalues>
+          <attvalue for="0" value="taste" />
+          <attvalue for="1" value="53" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="merch" label="周边">
+        <attvalues>
+          <attvalue for="0" value="merchandise" />
+          <attvalue for="1" value="116" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="cup" label="杯子">
+        <attvalues>
+          <attvalue for="0" value="merchandise" />
+          <attvalue for="1" value="91" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="sticker" label="贴纸">
+        <attvalues>
+          <attvalue for="0" value="merchandise" />
+          <attvalue for="1" value="62" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="packaging" label="包装">
+        <attvalues>
+          <attvalue for="0" value="merchandise" />
+          <attvalue for="1" value="78" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="checkin" label="打卡">
+        <attvalues>
+          <attvalue for="0" value="social" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="photogenic" label="出片">
+        <attvalues>
+          <attvalue for="0" value="social" />
+          <attvalue for="1" value="11" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="collect" label="收藏">
+        <attvalues>
+          <attvalue for="0" value="behavior" />
+          <attvalue for="1" value="13" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="fun" label="会玩">
+        <attvalues>
+          <attvalue for="0" value="brand_association" />
+          <attvalue for="1" value="63" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="young" label="年轻">
+        <attvalues>
+          <attvalue for="0" value="brand_association" />
+          <attvalue for="1" value="52" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="creative" label="创意强">
+        <attvalues>
+          <attvalue for="0" value="brand_association" />
+          <attvalue for="1" value="68" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="brainwash" label="洗脑">
+        <attvalues>
+          <attvalue for="0" value="brand_association" />
+          <attvalue for="1" value="18" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="overmarketing" label="营销过度">
+        <attvalues>
+          <attvalue for="0" value="negative_feedback" />
+          <attvalue for="1" value="5" />
+          <attvalue for="2" value="xiaohongshu" />
+        </attvalues>
+      </node>
+      <node id="repurchase" label="复购">
+        <attvalues>
+          <attvalue for="0" value="behavior" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="xiaohongshu" />
+        </attvalues>
+      </node>
+      <node id="worth_buying" label="值得买">
+        <attvalues>
+          <attvalue for="0" value="behavior" />
+          <attvalue for="1" value="38" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="sold_out" label="缺货">
+        <attvalues>
+          <attvalue for="0" value="store_experience" />
+          <attvalue for="1" value="12" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="queue" label="排队">
+        <attvalues>
+          <attvalue for="0" value="store_experience" />
+          <attvalue for="1" value="4" />
+          <attvalue for="2" value="xiaohongshu" />
+        </attvalues>
+      </node>
+      <node id="store_exp" label="门店体验">
+        <attvalues>
+          <attvalue for="0" value="store_experience" />
+          <attvalue for="1" value="48" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="coupon" label="优惠券">
+        <attvalues>
+          <attvalue for="0" value="behavior" />
+          <attvalue for="1" value="14" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+      <node id="price" label="价格">
+        <attvalues>
+          <attvalue for="0" value="behavior" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="all" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="rui" target="duo" id="0" weight="495">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="drink" id="1" weight="356">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="marriage" id="2" weight="261">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="latte" id="3" weight="171">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="wedding" id="4" weight="148">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="green_latte" id="5" weight="140">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="merch" id="6" weight="115">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="alliance" id="7" weight="97">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="crazy" id="8" weight="96">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="good_taste" id="9" weight="91">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="cup" id="10" weight="87">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="americano" id="11" weight="75">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="packaging" id="12" weight="75">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="creative" id="13" weight="66">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="grape_americano" id="14" weight="65">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="fun" id="15" weight="63">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="plot" id="16" weight="61">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="sticker" id="17" weight="60">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="taste" id="18" weight="53">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="young" id="19" weight="50">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="store_exp" id="20" weight="47">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="checkin" id="21" weight="45">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="price" id="22" weight="44">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="divorce" id="23" weight="42">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="worth_buying" id="24" weight="38">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="bad_taste" id="25" weight="27">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="brainwash" id="26" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="coupon" id="27" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="collect" id="28" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="sold_out" id="29" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="photogenic" id="30" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="overmarketing" id="31" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="queue" id="32" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="rui" target="repurchase" id="33" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="marriage" id="34" weight="232">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="drink" id="35" weight="224">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="wedding" id="36" weight="123">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="latte" id="37" weight="102">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="merch" id="38" weight="102">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="crazy" id="39" weight="90">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="green_latte" id="40" weight="88">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="alliance" id="41" weight="80">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="cup" id="42" weight="78">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="packaging" id="43" weight="70">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="creative" id="44" weight="62">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="fun" id="45" weight="61">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="plot" id="46" weight="60">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="sticker" id="47" weight="52">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="young" id="48" weight="50">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="checkin" id="49" weight="45">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="good_taste" id="50" weight="42">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="divorce" id="51" weight="37">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="price" id="52" weight="28">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="store_exp" id="53" weight="25">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="worth_buying" id="54" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="taste" id="55" weight="21">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="americano" id="56" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="grape_americano" id="57" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="brainwash" id="58" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="sold_out" id="59" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="collect" id="60" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="coupon" id="61" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="photogenic" id="62" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="bad_taste" id="63" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="overmarketing" id="64" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="duo" target="queue" id="65" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="marriage" id="66" weight="84">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="drink" id="67" weight="82">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="crazy" id="68" weight="45">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="creative" id="69" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="alliance" id="70" weight="36">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="plot" id="71" weight="36">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="latte" id="72" weight="35">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="fun" id="73" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="green_latte" id="74" weight="30">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="merch" id="75" weight="24">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="young" id="76" weight="23">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="packaging" id="77" weight="20">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="good_taste" id="78" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="cup" id="79" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="worth_buying" id="80" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="divorce" id="81" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="checkin" id="82" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="americano" id="83" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="grape_americano" id="84" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="price" id="85" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="store_exp" id="86" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="brainwash" id="87" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="taste" id="88" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="coupon" id="89" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="sticker" id="90" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="collect" id="91" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="overmarketing" id="92" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="wedding" target="photogenic" id="93" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="drink" id="94" weight="118">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="crazy" id="95" weight="46">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="latte" id="96" weight="41">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="alliance" id="97" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="plot" id="98" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="merch" id="99" weight="38">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="green_latte" id="100" weight="37">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="packaging" id="101" weight="33">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="creative" id="102" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="cup" id="103" weight="29">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="fun" id="104" weight="29">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="young" id="105" weight="25">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="checkin" id="106" weight="16">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="good_taste" id="107" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="worth_buying" id="108" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="price" id="109" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="divorce" id="110" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="sticker" id="111" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="americano" id="112" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="collect" id="113" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="coupon" id="114" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="grape_americano" id="115" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="brainwash" id="116" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="store_exp" id="117" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="overmarketing" id="118" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="sold_out" id="119" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="marriage" target="taste" id="120" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="alliance" id="121" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="creative" id="122" weight="29">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="fun" id="123" weight="26">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="crazy" id="124" weight="25">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="drink" id="125" weight="24">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="young" id="126" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="latte" id="127" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="packaging" id="128" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="green_latte" id="129" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="merch" id="130" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="worth_buying" id="131" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="brainwash" id="132" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="price" id="133" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="divorce" id="134" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="overmarketing" id="135" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="collect" id="136" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="coupon" id="137" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="good_taste" id="138" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="store_exp" id="139" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="plot" target="taste" id="140" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="fun" id="141" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="drink" id="142" weight="36">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="creative" id="143" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="alliance" id="144" weight="30">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="young" id="145" weight="30">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="merch" id="146" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="worth_buying" id="147" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="latte" id="148" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="divorce" id="149" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="green_latte" id="150" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="good_taste" id="151" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="price" id="152" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="brainwash" id="153" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="checkin" id="154" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="packaging" id="155" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="americano" id="156" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="cup" id="157" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="store_exp" id="158" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="grape_americano" id="159" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="collect" id="160" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="taste" id="161" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="overmarketing" id="162" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="queue" id="163" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="coupon" id="164" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="crazy" target="photogenic" id="165" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="drink" id="166" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="creative" id="167" weight="30">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="fun" id="168" weight="26">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="latte" id="169" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="worth_buying" id="170" weight="17">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="young" id="171" weight="17">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="green_latte" id="172" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="good_taste" id="173" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="merch" id="174" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="packaging" id="175" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="store_exp" id="176" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="price" id="177" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="brainwash" id="178" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="taste" id="179" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="divorce" id="180" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="overmarketing" id="181" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="checkin" id="182" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="collect" id="183" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="coupon" id="184" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="cup" id="185" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="photogenic" id="186" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="alliance" target="sticker" id="187" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="fun" id="188" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="drink" id="189" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="latte" id="190" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="green_latte" id="191" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="young" id="192" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="creative" id="193" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="price" id="194" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="bad_taste" id="195" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="weibo" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="good_taste" id="196" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="americano" id="197" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="checkin" id="198" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="cup" id="199" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="grape_americano" id="200" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="divorce" target="taste" id="201" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="latte" id="202" weight="136">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="green_latte" id="203" weight="111">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="merch" id="204" weight="82">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="good_taste" id="205" weight="68">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="cup" id="206" weight="58">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="americano" id="207" weight="56">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="packaging" id="208" weight="51">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="grape_americano" id="209" weight="47">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="taste" id="210" weight="46">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="store_exp" id="211" weight="39">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="sticker" id="212" weight="38">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="checkin" id="213" weight="36">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="creative" id="214" weight="33">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="price" id="215" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="worth_buying" id="216" weight="27">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="young" id="217" weight="26">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="fun" id="218" weight="23">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="bad_taste" id="219" weight="16">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="coupon" id="220" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="sold_out" id="221" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="photogenic" id="222" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="brainwash" id="223" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="drink" target="collect" id="224" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="latte" id="225" weight="140">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="good_taste" id="226" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="merch" id="227" weight="27">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="taste" id="228" weight="27">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="cup" id="229" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="americano" id="230" weight="18">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="grape_americano" id="231" weight="17">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="packaging" id="232" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="checkin" id="233" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="sticker" id="234" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="bad_taste" id="235" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="price" id="236" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="creative" id="237" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="store_exp" id="238" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="worth_buying" id="239" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="fun" id="240" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="photogenic" id="241" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="young" id="242" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="green_latte" target="brainwash" id="243" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="americano" id="244" weight="64">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="good_taste" id="245" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="taste" id="246" weight="20">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="latte" id="247" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="bad_taste" id="248" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="cup" id="249" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="merch" id="250" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="packaging" id="251" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="price" id="252" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="store_exp" id="253" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="sticker" id="254" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="worth_buying" id="255" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="grape_americano" target="coupon" id="256" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="good_taste" id="257" weight="52">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="taste" id="258" weight="35">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="merch" id="259" weight="33">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="cup" id="260" weight="28">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="americano" id="261" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="packaging" id="262" weight="20">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="checkin" id="263" weight="16">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="sticker" id="264" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="creative" id="265" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="price" id="266" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="store_exp" id="267" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="worth_buying" id="268" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="bad_taste" id="269" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="young" id="270" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="fun" id="271" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="coupon" id="272" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="photogenic" id="273" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="latte" target="brainwash" id="274" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="good_taste" id="275" weight="34">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="taste" id="276" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="bad_taste" id="277" weight="13">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="cup" id="278" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="merch" id="279" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="price" id="280" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="store_exp" id="281" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="sticker" id="282" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="packaging" id="283" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="worth_buying" id="284" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="americano" target="coupon" id="285" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="taste" id="286" weight="23">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="merch" id="287" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="cup" id="288" weight="16">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="store_exp" id="289" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="packaging" id="290" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="sticker" id="291" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="bad_taste" id="292" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="checkin" id="293" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="worth_buying" id="294" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="creative" id="295" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="price" id="296" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="young" id="297" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="brainwash" id="298" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="coupon" id="299" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="good_taste" target="fun" id="300" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="cup" id="301" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="merch" id="302" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="store_exp" id="303" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="taste" id="304" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="brainwash" id="305" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="bad_taste" target="sticker" id="306" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="cup" id="307" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="merch" id="308" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="price" id="309" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="creative" id="310" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="store_exp" id="311" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="worth_buying" id="312" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="young" id="313" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="brainwash" id="314" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="checkin" id="315" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="packaging" id="316" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="fun" id="317" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="coupon" id="318" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="taste" target="sticker" id="319" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="cup" id="320" weight="40">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="packaging" id="321" weight="37">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="sticker" id="322" weight="30">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="creative" id="323" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="store_exp" id="324" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="checkin" id="325" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="sold_out" id="326" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="young" id="327" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="coupon" id="328" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="fun" id="329" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="worth_buying" id="330" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="brainwash" id="331" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="collect" id="332" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="price" id="333" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="merch" target="photogenic" id="334" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="packaging" id="335" weight="33">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="sticker" id="336" weight="27">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="store_exp" id="337" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="checkin" id="338" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="coupon" id="339" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="price" id="340" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="sold_out" id="341" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="creative" id="342" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="collect" id="343" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="worth_buying" id="344" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="cup" target="young" id="345" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="packaging" id="346" weight="24">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="checkin" id="347" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="store_exp" id="348" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="coupon" id="349" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="sold_out" id="350" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="price" id="351" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="sticker" target="collect" id="352" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="creative" id="353" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="store_exp" id="354" weight="15">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="checkin" id="355" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="photogenic" id="356" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="fun" id="357" weight="8">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="brainwash" id="358" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="worth_buying" id="359" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="young" id="360" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="coupon" id="361" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="overmarketing" id="362" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="sold_out" id="363" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="collect" id="364" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="packaging" target="price" id="365" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="fun" id="366" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="store_exp" id="367" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="creative" id="368" weight="10">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="price" id="369" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="young" id="370" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="coupon" id="371" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="queue" id="372" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="brainwash" id="373" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="checkin" target="worth_buying" id="374" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="photogenic" target="creative" id="375" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="photogenic" target="worth_buying" id="376" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="photogenic" target="brainwash" id="377" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="photogenic" target="store_exp" id="378" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="photogenic" target="young" id="379" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="collect" target="creative" id="380" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="collect" target="worth_buying" id="381" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="collect" target="fun" id="382" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="collect" target="brainwash" id="383" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="collect" target="young" id="384" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="creative" id="385" weight="31">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="young" id="386" weight="22">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="worth_buying" id="387" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="brainwash" id="388" weight="7">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="price" id="389" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="queue" id="390" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="fun" target="store_exp" id="391" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="creative" id="392" weight="32">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="brainwash" id="393" weight="11">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="worth_buying" id="394" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="store_exp" id="395" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="price" id="396" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="queue" id="397" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="young" target="coupon" id="398" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="worth_buying" id="399" weight="19">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="brainwash" id="400" weight="14">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="store_exp" id="401" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="price" id="402" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="overmarketing" id="403" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="queue" id="404" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="creative" target="coupon" id="405" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="brainwash" target="worth_buying" id="406" weight="4">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="brainwash" target="price" id="407" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="brainwash" target="store_exp" id="408" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="overmarketing" target="worth_buying" id="409" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="worth_buying" target="store_exp" id="410" weight="12">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="worth_buying" target="price" id="411" weight="6">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="worth_buying" target="coupon" id="412" weight="2">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="sold_out" target="coupon" id="413" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="sold_out" target="store_exp" id="414" weight="3">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="store_exp" target="price" id="415" weight="9">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+      <edge source="store_exp" target="coupon" id="416" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="xiaohongshu" />
+        </attvalues>
+      </edge>
+      <edge source="coupon" target="price" id="417" weight="5">
+        <attvalues>
+          <attvalue for="3" value="cooccurrence" />
+          <attvalue for="4" value="all" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

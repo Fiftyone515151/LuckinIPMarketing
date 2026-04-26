@@ -1,0 +1,13 @@
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+vendor/Spider_XHS/.env
+vendor/Spider_XHS/datas/
+node_modules/
